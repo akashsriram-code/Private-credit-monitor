@@ -1,5 +1,40 @@
 [
   {
+    "accession_number": "0001193125-26-489058",
+    "cik": "0001920453",
+    "company_name": "K - Fidelity Private Credit Fund",
+    "form_type": "8-K",
+    "filed_date": "2026-12-07",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1920453/000119312526489058/0001193125-26-489058.txt",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/1920453/000119312526489058/0001193125-26-489058-index.html",
+    "tracked_name": "Fidelity Private Credit Company LLC",
+    "tracked_type": "Private",
+    "matched_keywords": [
+      "credit fund",
+      "direct lending",
+      "private credit",
+      "senior secured"
+    ],
+    "description": "8-K item sections referenced: 1.01, 2.03, 9.01",
+    "openarena_output": "SEC Filing Analysis: K - Fidelity Private Credit Fund - 8-K\nA. Relevance Verdict\nHIGHLY RELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\n8-K item sections referenced: 1.01, 2.03, 9.01\n\nC. What's New\nMatched keywords: credit fund, direct lending, private credit, senior secured.\n8-K item sections referenced: 1.01, 2.03, 9.01\n\nD. Most Important Points\nFidelity Private Credit Company LLC is on the watchlist and matched a recent 8-K filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
+    "openarena_title": "SEC Filing Analysis: K - Fidelity Private Credit Fund - 8-K",
+    "relevance_verdict": "HIGHLY RELEVANT TO PRIVATE CREDIT",
+    "one_line_takeaway": "8-K item sections referenced: 1.01, 2.03, 9.01",
+    "whats_new": [
+      "Matched keywords: credit fund, direct lending, private credit, senior secured. 8-K item sections referenced: 1.01, 2.03, 9.01"
+    ],
+    "remaining_sections": {
+      "most_important_points": [
+        "Fidelity Private Credit Company LLC is on the watchlist and matched a recent 8-K filing."
+      ],
+      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
+    },
+    "wire_recommendation": "HIGH",
+    "analysis_source": "fallback",
+    "openarena_error": "HTTP Error 401: Invalid Token",
+    "source": "sec-daily-index"
+  },
+  {
     "accession_number": "0001193125-26-475871",
     "cik": "0001812554",
     "company_name": "K - Blue Owl Credit Income Corp.",
@@ -2604,42 +2639,6 @@
     "remaining_sections": {
       "most_important_points": [
         "Blue Owl Technology Income Corp is on the watchlist and matched a recent 8-K filing."
-      ],
-      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
-    },
-    "wire_recommendation": "HIGH",
-    "analysis_source": "fallback",
-    "openarena_error": "HTTP Error 401: Invalid Token",
-    "source": "sec-daily-index"
-  },
-  {
-    "accession_number": "0001193125-26-411315",
-    "cik": "0001812554",
-    "company_name": "K - Blue Owl Credit Income Corp.",
-    "form_type": "8-K",
-    "filed_date": "2026-10-02",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/1812554/000119312526411315/0001193125-26-411315.txt",
-    "index_url": "https://www.sec.gov/Archives/edgar/data/1812554/000119312526411315/0001193125-26-411315-index.html",
-    "tracked_name": "Blue Owl Credit Income Corp",
-    "tracked_type": "Private",
-    "matched_keywords": [
-      "credit fund",
-      "credit income",
-      "direct lending",
-      "private credit",
-      "senior secured"
-    ],
-    "description": "8-K item sections referenced: 7.01",
-    "openarena_output": "SEC Filing Analysis: K - Blue Owl Credit Income Corp. - 8-K\nA. Relevance Verdict\nHIGHLY RELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\n8-K item sections referenced: 7.01\n\nC. What's New\nMatched keywords: credit fund, credit income, direct lending, private credit, senior secured.\n8-K item sections referenced: 7.01\n\nD. Most Important Points\nBlue Owl Credit Income Corp is on the watchlist and matched a recent 8-K filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
-    "openarena_title": "SEC Filing Analysis: K - Blue Owl Credit Income Corp. - 8-K",
-    "relevance_verdict": "HIGHLY RELEVANT TO PRIVATE CREDIT",
-    "one_line_takeaway": "8-K item sections referenced: 7.01",
-    "whats_new": [
-      "Matched keywords: credit fund, credit income, direct lending, private credit, senior secured. 8-K item sections referenced: 7.01"
-    ],
-    "remaining_sections": {
-      "most_important_points": [
-        "Blue Owl Credit Income Corp is on the watchlist and matched a recent 8-K filing."
       ],
       "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
     },
