@@ -1,5 +1,73 @@
 [
   {
+    "accession_number": "0001628280-26-079463",
+    "cik": "0001838126",
+    "company_name": "K - HPS Corporate Lending Fund",
+    "form_type": "8-K",
+    "filed_date": "2026-12-16",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1838126/000162828026079463/0001628280-26-079463.txt",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/1838126/000162828026079463/0001628280-26-079463-index.html",
+    "tracked_name": "HPS Corporate Lending Fund",
+    "tracked_type": "Private",
+    "matched_keywords": [
+      "direct lending",
+      "lending fund",
+      "private debt",
+      "senior secured"
+    ],
+    "description": "8-K item sections referenced: 7.01, 9.01",
+    "openarena_output": "SEC Filing Analysis: K - HPS Corporate Lending Fund - 8-K\nA. Relevance Verdict\nRELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\n8-K item sections referenced: 7.01, 9.01\n\nC. What's New\nMatched keywords: direct lending, lending fund, private debt, senior secured.\n8-K item sections referenced: 7.01, 9.01\n\nD. Most Important Points\nHPS Corporate Lending Fund is on the watchlist and matched a recent 8-K filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
+    "openarena_title": "SEC Filing Analysis: K - HPS Corporate Lending Fund - 8-K",
+    "relevance_verdict": "RELEVANT TO PRIVATE CREDIT",
+    "one_line_takeaway": "8-K item sections referenced: 7.01, 9.01",
+    "whats_new": [
+      "Matched keywords: direct lending, lending fund, private debt, senior secured. 8-K item sections referenced: 7.01, 9.01"
+    ],
+    "remaining_sections": {
+      "most_important_points": [
+        "HPS Corporate Lending Fund is on the watchlist and matched a recent 8-K filing."
+      ],
+      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
+    },
+    "wire_recommendation": "UNKNOWN",
+    "analysis_source": "fallback",
+    "openarena_error": "HTTP Error 401: Invalid Token",
+    "source": "sec-daily-index"
+  },
+  {
+    "accession_number": "0001140361-26-048247",
+    "cik": "0001902649",
+    "company_name": "K - BlackRock Private Credit Fund",
+    "form_type": "8-K",
+    "filed_date": "2026-12-16",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1902649/000114036126048247/0001140361-26-048247.txt",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/1902649/000114036126048247/0001140361-26-048247-index.html",
+    "tracked_name": "BlackRock Private Credit Fund",
+    "tracked_type": "Private",
+    "matched_keywords": [
+      "credit fund",
+      "private credit"
+    ],
+    "description": "8-K item sections referenced: 8.01",
+    "openarena_output": "SEC Filing Analysis: K - BlackRock Private Credit Fund - 8-K\nA. Relevance Verdict\nHIGHLY RELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\n8-K item sections referenced: 8.01\n\nC. What's New\nMatched keywords: credit fund, private credit.\n8-K item sections referenced: 8.01\n\nD. Most Important Points\nBlackRock Private Credit Fund is on the watchlist and matched a recent 8-K filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
+    "openarena_title": "SEC Filing Analysis: K - BlackRock Private Credit Fund - 8-K",
+    "relevance_verdict": "HIGHLY RELEVANT TO PRIVATE CREDIT",
+    "one_line_takeaway": "8-K item sections referenced: 8.01",
+    "whats_new": [
+      "Matched keywords: credit fund, private credit. 8-K item sections referenced: 8.01"
+    ],
+    "remaining_sections": {
+      "most_important_points": [
+        "BlackRock Private Credit Fund is on the watchlist and matched a recent 8-K filing."
+      ],
+      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
+    },
+    "wire_recommendation": "HIGH",
+    "analysis_source": "fallback",
+    "openarena_error": "HTTP Error 401: Invalid Token",
+    "source": "sec-daily-index"
+  },
+  {
     "accession_number": "0001193125-26-493064",
     "cik": "0001950803",
     "company_name": "K - Stepstone Private Credit Fund LLC",
@@ -2570,72 +2638,6 @@
     "remaining_sections": {
       "most_important_points": [
         "Goldman Sachs BDC Inc. is on the watchlist and matched a recent 8-K filing."
-      ],
-      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
-    },
-    "wire_recommendation": "HIGH",
-    "analysis_source": "fallback",
-    "openarena_error": "HTTP Error 401: Invalid Token",
-    "source": "sec-daily-index"
-  },
-  {
-    "accession_number": "0001104659-26-113727",
-    "cik": "0001975736",
-    "company_name": "I/A - KKR FS Income Trust Select",
-    "form_type": "SC TO-I/A",
-    "filed_date": "2026-10-05",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/1975736/000110465926113727/0001104659-26-113727.txt",
-    "index_url": "https://www.sec.gov/Archives/edgar/data/1975736/000110465926113727/0001104659-26-113727-index.html",
-    "tracked_name": "KKR FS Income Trust",
-    "tracked_type": "Private",
-    "matched_keywords": [
-      "direct lending",
-      "private credit"
-    ],
-    "description": "to Private Credit investing. Asset performance of the Fund to-date has been strong, and we believe that the pairing of direct lending with a dedicated asset-based finance (&ldquo;ABF&rdquo;) allocation continues to be a compelling strategy built for all-weather performance throughout the credit cycle, including the env",
-    "openarena_output": "SEC Filing Analysis: I/A - KKR FS Income Trust Select - SC TO-I/A\nA. Relevance Verdict\nHIGHLY RELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\nto Private Credit investing. Asset performance of the Fund to-date has been strong, and we believe that the pairing of direct lending with a dedicated asset-based finance (&ldquo;ABF&rdquo;) allocation continues to be a compelling strategy built for all-weather performance throughout the credit cycle, including the env\n\nC. What's New\nMatched keywords: direct lending, private credit.\nto Private Credit investing. Asset performance of the Fund to-date has been strong, and we believe that the pairing of direct lending with a dedicated asset-based finance (&ldquo;ABF&rdquo;) allocation continues to be a compelling strategy built for all-weather performance throughout the credit cycle, including the env\n\nD. Most Important Points\nKKR FS Income Trust is on the watchlist and matched a recent SC TO-I/A filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
-    "openarena_title": "SEC Filing Analysis: I/A - KKR FS Income Trust Select - SC TO-I/A",
-    "relevance_verdict": "HIGHLY RELEVANT TO PRIVATE CREDIT",
-    "one_line_takeaway": "to Private Credit investing. Asset performance of the Fund to-date has been strong, and we believe that the pairing of direct lending with a dedicated asset-based finance (&ldquo;ABF&rdquo;) allocation continues to be a compelling strategy built for all-weather performance throughout the credit cycle, including the env",
-    "whats_new": [
-      "Matched keywords: direct lending, private credit. to Private Credit investing. Asset performance of the Fund to-date has been strong, and we believe that the pairing of direct lending with a dedicated asset-based finance (&ldquo;ABF&rdquo;) allocation continues to be a compelling strategy built for all-weather performance throughout the credit cycle, including the env"
-    ],
-    "remaining_sections": {
-      "most_important_points": [
-        "KKR FS Income Trust is on the watchlist and matched a recent SC TO-I/A filing."
-      ],
-      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
-    },
-    "wire_recommendation": "HIGH",
-    "analysis_source": "fallback",
-    "openarena_error": "HTTP Error 401: Invalid Token",
-    "source": "sec-daily-index"
-  },
-  {
-    "accession_number": "0001104659-26-113726",
-    "cik": "0001930679",
-    "company_name": "I/A - KKR FS Income Trust",
-    "form_type": "SC TO-I/A",
-    "filed_date": "2026-10-05",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/1930679/000110465926113726/0001104659-26-113726.txt",
-    "index_url": "https://www.sec.gov/Archives/edgar/data/1930679/000110465926113726/0001104659-26-113726-index.html",
-    "tracked_name": "KKR FS Income Trust",
-    "tracked_type": "Private",
-    "matched_keywords": [
-      "direct lending",
-      "private credit"
-    ],
-    "description": "to Private Credit investing. Asset performance of the Fund to-date has been strong, and we believe that the pairing of direct lending with a dedicated asset-based finance (&ldquo;ABF&rdquo;) allocation continues to be a compelling strategy built for all-weather performance throughout the credit cycle, including the env",
-    "openarena_output": "SEC Filing Analysis: I/A - KKR FS Income Trust - SC TO-I/A\nA. Relevance Verdict\nHIGHLY RELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\nto Private Credit investing. Asset performance of the Fund to-date has been strong, and we believe that the pairing of direct lending with a dedicated asset-based finance (&ldquo;ABF&rdquo;) allocation continues to be a compelling strategy built for all-weather performance throughout the credit cycle, including the env\n\nC. What's New\nMatched keywords: direct lending, private credit.\nto Private Credit investing. Asset performance of the Fund to-date has been strong, and we believe that the pairing of direct lending with a dedicated asset-based finance (&ldquo;ABF&rdquo;) allocation continues to be a compelling strategy built for all-weather performance throughout the credit cycle, including the env\n\nD. Most Important Points\nKKR FS Income Trust is on the watchlist and matched a recent SC TO-I/A filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
-    "openarena_title": "SEC Filing Analysis: I/A - KKR FS Income Trust - SC TO-I/A",
-    "relevance_verdict": "HIGHLY RELEVANT TO PRIVATE CREDIT",
-    "one_line_takeaway": "to Private Credit investing. Asset performance of the Fund to-date has been strong, and we believe that the pairing of direct lending with a dedicated asset-based finance (&ldquo;ABF&rdquo;) allocation continues to be a compelling strategy built for all-weather performance throughout the credit cycle, including the env",
-    "whats_new": [
-      "Matched keywords: direct lending, private credit. to Private Credit investing. Asset performance of the Fund to-date has been strong, and we believe that the pairing of direct lending with a dedicated asset-based finance (&ldquo;ABF&rdquo;) allocation continues to be a compelling strategy built for all-weather performance throughout the credit cycle, including the env"
-    ],
-    "remaining_sections": {
-      "most_important_points": [
-        "KKR FS Income Trust is on the watchlist and matched a recent SC TO-I/A filing."
       ],
       "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
     },
