@@ -1,5 +1,37 @@
 [
   {
+    "accession_number": "0001193125-26-499598",
+    "cik": "0001418076",
+    "company_name": "K - SLR Investment Corp.",
+    "form_type": "8-K",
+    "filed_date": "2026-12-16",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1418076/000119312526499598/0001193125-26-499598.txt",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/1418076/000119312526499598/0001193125-26-499598-index.html",
+    "tracked_name": "SLR Investment Corp.",
+    "tracked_type": "Public",
+    "matched_keywords": [
+      "senior secured"
+    ],
+    "description": "8-K item sections referenced: 1.01",
+    "openarena_output": "SEC Filing Analysis: K - SLR Investment Corp. - 8-K\nA. Relevance Verdict\nRELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\n8-K item sections referenced: 1.01\n\nC. What's New\nMatched keywords: senior secured.\n8-K item sections referenced: 1.01\n\nD. Most Important Points\nSLR Investment Corp. is on the watchlist and matched a recent 8-K filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
+    "openarena_title": "SEC Filing Analysis: K - SLR Investment Corp. - 8-K",
+    "relevance_verdict": "RELEVANT TO PRIVATE CREDIT",
+    "one_line_takeaway": "8-K item sections referenced: 1.01",
+    "whats_new": [
+      "Matched keywords: senior secured. 8-K item sections referenced: 1.01"
+    ],
+    "remaining_sections": {
+      "most_important_points": [
+        "SLR Investment Corp. is on the watchlist and matched a recent 8-K filing."
+      ],
+      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
+    },
+    "wire_recommendation": "UNKNOWN",
+    "analysis_source": "fallback",
+    "openarena_error": "HTTP Error 401: Invalid Token",
+    "source": "sec-daily-index"
+  },
+  {
     "accession_number": "0001628280-26-079463",
     "cik": "0001838126",
     "company_name": "K - HPS Corporate Lending Fund",
@@ -2610,38 +2642,6 @@
       "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
     },
     "wire_recommendation": "UNKNOWN",
-    "analysis_source": "fallback",
-    "openarena_error": "HTTP Error 401: Invalid Token",
-    "source": "sec-daily-index"
-  },
-  {
-    "accession_number": "0001193125-26-414262",
-    "cik": "0001572694",
-    "company_name": "K - Goldman Sachs BDC, Inc.",
-    "form_type": "8-K",
-    "filed_date": "2026-10-05",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/1572694/000119312526414262/0001193125-26-414262.txt",
-    "index_url": "https://www.sec.gov/Archives/edgar/data/1572694/000119312526414262/0001193125-26-414262-index.html",
-    "tracked_name": "Goldman Sachs BDC Inc.",
-    "tracked_type": "Public",
-    "matched_keywords": [
-      "private credit"
-    ],
-    "description": "8-K item sections referenced: 7.01",
-    "openarena_output": "SEC Filing Analysis: K - Goldman Sachs BDC, Inc. - 8-K\nA. Relevance Verdict\nHIGHLY RELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\n8-K item sections referenced: 7.01\n\nC. What's New\nMatched keywords: private credit.\n8-K item sections referenced: 7.01\n\nD. Most Important Points\nGoldman Sachs BDC Inc. is on the watchlist and matched a recent 8-K filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
-    "openarena_title": "SEC Filing Analysis: K - Goldman Sachs BDC, Inc. - 8-K",
-    "relevance_verdict": "HIGHLY RELEVANT TO PRIVATE CREDIT",
-    "one_line_takeaway": "8-K item sections referenced: 7.01",
-    "whats_new": [
-      "Matched keywords: private credit. 8-K item sections referenced: 7.01"
-    ],
-    "remaining_sections": {
-      "most_important_points": [
-        "Goldman Sachs BDC Inc. is on the watchlist and matched a recent 8-K filing."
-      ],
-      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
-    },
-    "wire_recommendation": "HIGH",
     "analysis_source": "fallback",
     "openarena_error": "HTTP Error 401: Invalid Token",
     "source": "sec-daily-index"
