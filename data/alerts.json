@@ -1,5 +1,38 @@
 [
   {
+    "accession_number": "0001193125-26-503121",
+    "cik": "0001950803",
+    "company_name": "K - Stepstone Private Credit Fund LLC",
+    "form_type": "8-K",
+    "filed_date": "2026-12-18",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1950803/000119312526503121/0001193125-26-503121.txt",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/1950803/000119312526503121/0001193125-26-503121-index.html",
+    "tracked_name": "StepStone Private Credit Fund LLC",
+    "tracked_type": "Private",
+    "matched_keywords": [
+      "credit fund",
+      "private credit"
+    ],
+    "description": "s FILED AS OF DATE: 20261218 DATE AS OF CHANGE: 20261218 FILER: COMPANY DATA: COMPANY CONFORMED NAME: Stepstone Private Credit Fund LLC CENTRAL INDEX KEY: 0001950803 ORGANIZATION NAME: EIN: 000000000 STATE OF INCORPORATION: DE FISCAL YEAR END: 1231 FILING VALUES: FORM TYPE: 8-K SEC ACT: 1934 Act SEC FILE NUMBER: 814-01",
+    "openarena_output": "SEC Filing Analysis: K - Stepstone Private Credit Fund LLC - 8-K\nA. Relevance Verdict\nHIGHLY RELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\ns FILED AS OF DATE: 20261218 DATE AS OF CHANGE: 20261218 FILER: COMPANY DATA: COMPANY CONFORMED NAME: Stepstone Private Credit Fund LLC CENTRAL INDEX KEY: 0001950803 ORGANIZATION NAME: EIN: 000000000 STATE OF INCORPORATION: DE FISCAL YEAR END: 1231 FILING VALUES: FORM TYPE: 8-K SEC ACT: 1934 Act SEC FILE NUMBER: 814-01\n\nC. What's New\nMatched keywords: credit fund, private credit.\ns FILED AS OF DATE: 20261218 DATE AS OF CHANGE: 20261218 FILER: COMPANY DATA: COMPANY CONFORMED NAME: Stepstone Private Credit Fund LLC CENTRAL INDEX KEY: 0001950803 ORGANIZATION NAME: EIN: 000000000 STATE OF INCORPORATION: DE FISCAL YEAR END: 1231 FILING VALUES: FORM TYPE: 8-K SEC ACT: 1934 Act SEC FILE NUMBER: 814-01\n\nD. Most Important Points\nStepStone Private Credit Fund LLC is on the watchlist and matched a recent 8-K filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
+    "openarena_title": "SEC Filing Analysis: K - Stepstone Private Credit Fund LLC - 8-K",
+    "relevance_verdict": "HIGHLY RELEVANT TO PRIVATE CREDIT",
+    "one_line_takeaway": "s FILED AS OF DATE: 20261218 DATE AS OF CHANGE: 20261218 FILER: COMPANY DATA: COMPANY CONFORMED NAME: Stepstone Private Credit Fund LLC CENTRAL INDEX KEY: 0001950803 ORGANIZATION NAME: EIN: 000000000 STATE OF INCORPORATION: DE FISCAL YEAR END: 1231 FILING VALUES: FORM TYPE: 8-K SEC ACT: 1934 Act SEC FILE NUMBER: 814-01",
+    "whats_new": [
+      "Matched keywords: credit fund, private credit. s FILED AS OF DATE: 20261218 DATE AS OF CHANGE: 20261218 FILER: COMPANY DATA: COMPANY CONFORMED NAME: Stepstone Private Credit Fund LLC CENTRAL INDEX KEY: 0001950803 ORGANIZATION NAME: EIN: 000000000 STATE OF INCORPORATION: DE FISCAL YEAR END: 1231 FILING VALUES: FORM TYPE: 8-K SEC ACT: 1934 Act SEC FILE NUMBER: 814-01"
+    ],
+    "remaining_sections": {
+      "most_important_points": [
+        "StepStone Private Credit Fund LLC is on the watchlist and matched a recent 8-K filing."
+      ],
+      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
+    },
+    "wire_recommendation": "HIGH",
+    "analysis_source": "fallback",
+    "openarena_error": "HTTP Error 401: Invalid Token",
+    "source": "sec-daily-index"
+  },
+  {
     "accession_number": "0001193125-26-500446",
     "cik": "0001920453",
     "company_name": "K - Fidelity Private Credit Fund",
@@ -2611,39 +2644,6 @@
       "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
     },
     "wire_recommendation": "UNKNOWN",
-    "analysis_source": "fallback",
-    "openarena_error": "HTTP Error 401: Invalid Token",
-    "source": "sec-daily-index"
-  },
-  {
-    "accession_number": "0001476765-26-000072",
-    "cik": "0001476765",
-    "company_name": "K - GOLUB CAPITAL BDC, Inc.",
-    "form_type": "8-K",
-    "filed_date": "2026-10-06",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/1476765/000147676526000072/0001476765-26-000072.txt",
-    "index_url": "https://www.sec.gov/Archives/edgar/data/1476765/000147676526000072/0001476765-26-000072-index.html",
-    "tracked_name": "Golub Capital BDC Inc.",
-    "tracked_type": "Public",
-    "matched_keywords": [
-      "private credit",
-      "senior secured"
-    ],
-    "description": "8-K item sections referenced: 2.02, 9.01",
-    "openarena_output": "SEC Filing Analysis: K - GOLUB CAPITAL BDC, Inc. - 8-K\nA. Relevance Verdict\nHIGHLY RELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\n8-K item sections referenced: 2.02, 9.01\n\nC. What's New\nMatched keywords: private credit, senior secured.\n8-K item sections referenced: 2.02, 9.01\n\nD. Most Important Points\nGolub Capital BDC Inc. is on the watchlist and matched a recent 8-K filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
-    "openarena_title": "SEC Filing Analysis: K - GOLUB CAPITAL BDC, Inc. - 8-K",
-    "relevance_verdict": "HIGHLY RELEVANT TO PRIVATE CREDIT",
-    "one_line_takeaway": "8-K item sections referenced: 2.02, 9.01",
-    "whats_new": [
-      "Matched keywords: private credit, senior secured. 8-K item sections referenced: 2.02, 9.01"
-    ],
-    "remaining_sections": {
-      "most_important_points": [
-        "Golub Capital BDC Inc. is on the watchlist and matched a recent 8-K filing."
-      ],
-      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
-    },
-    "wire_recommendation": "HIGH",
     "analysis_source": "fallback",
     "openarena_error": "HTTP Error 401: Invalid Token",
     "source": "sec-daily-index"
