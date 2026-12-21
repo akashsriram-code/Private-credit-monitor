@@ -1,5 +1,74 @@
 [
   {
+    "accession_number": "0001803498-26-000069",
+    "cik": "0001803498",
+    "company_name": "K - Blackstone Private Credit Fund",
+    "form_type": "8-K",
+    "filed_date": "2026-12-21",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1803498/000180349826000069/0001803498-26-000069.txt",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/1803498/000180349826000069/0001803498-26-000069-index.html",
+    "tracked_name": "Blackstone Private Credit Fund",
+    "tracked_type": "Private",
+    "matched_keywords": [
+      "credit fund",
+      "private credit"
+    ],
+    "description": "8-K item sections referenced: 3.02, 7.01, 8.01",
+    "openarena_output": "SEC Filing Analysis: K - Blackstone Private Credit Fund - 8-K\nA. Relevance Verdict\nHIGHLY RELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\n8-K item sections referenced: 3.02, 7.01, 8.01\n\nC. What's New\nMatched keywords: credit fund, private credit.\n8-K item sections referenced: 3.02, 7.01, 8.01\n\nD. Most Important Points\nBlackstone Private Credit Fund is on the watchlist and matched a recent 8-K filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
+    "openarena_title": "SEC Filing Analysis: K - Blackstone Private Credit Fund - 8-K",
+    "relevance_verdict": "HIGHLY RELEVANT TO PRIVATE CREDIT",
+    "one_line_takeaway": "8-K item sections referenced: 3.02, 7.01, 8.01",
+    "whats_new": [
+      "Matched keywords: credit fund, private credit. 8-K item sections referenced: 3.02, 7.01, 8.01"
+    ],
+    "remaining_sections": {
+      "most_important_points": [
+        "Blackstone Private Credit Fund is on the watchlist and matched a recent 8-K filing."
+      ],
+      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
+    },
+    "wire_recommendation": "HIGH",
+    "analysis_source": "fallback",
+    "openarena_error": "HTTP Error 401: Invalid Token",
+    "source": "sec-daily-index"
+  },
+  {
+    "accession_number": "0001193125-26-504338",
+    "cik": "0001872371",
+    "company_name": "I/A - Oaktree Strategic Credit Fund",
+    "form_type": "SC TO-I/A",
+    "filed_date": "2026-12-21",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1872371/000119312526504338/0001193125-26-504338.txt",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/1872371/000119312526504338/0001193125-26-504338-index.html",
+    "tracked_name": "Oaktree Strategic Credit Fund",
+    "tracked_type": "Private",
+    "matched_keywords": [
+      "credit fund",
+      "direct lending",
+      "private credit",
+      "private debt",
+      "structured credit"
+    ],
+    "description": "OF DATE: 20261221 DATE AS OF CHANGE: 20261221 SUBJECT COMPANY: COMPANY DATA: COMPANY CONFORMED NAME: Oaktree Strategic Credit Fund CENTRAL INDEX KEY: 0001872371 ORGANIZATION NAME: EIN: 876478015 FISCAL YEAR END: 0930 FILING VALUES: FORM TYPE: SC TO-I/A SEC ACT: 1934 Act SEC FILE NUMBER: 005-93598 FILM NUMBER: 261662240",
+    "openarena_output": "SEC Filing Analysis: I/A - Oaktree Strategic Credit Fund - SC TO-I/A\nA. Relevance Verdict\nHIGHLY RELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\nOF DATE: 20261221 DATE AS OF CHANGE: 20261221 SUBJECT COMPANY: COMPANY DATA: COMPANY CONFORMED NAME: Oaktree Strategic Credit Fund CENTRAL INDEX KEY: 0001872371 ORGANIZATION NAME: EIN: 876478015 FISCAL YEAR END: 0930 FILING VALUES: FORM TYPE: SC TO-I/A SEC ACT: 1934 Act SEC FILE NUMBER: 005-93598 FILM NUMBER: 261662240\n\nC. What's New\nMatched keywords: credit fund, direct lending, private credit, private debt, structured credit.\nOF DATE: 20261221 DATE AS OF CHANGE: 20261221 SUBJECT COMPANY: COMPANY DATA: COMPANY CONFORMED NAME: Oaktree Strategic Credit Fund CENTRAL INDEX KEY: 0001872371 ORGANIZATION NAME: EIN: 876478015 FISCAL YEAR END: 0930 FILING VALUES: FORM TYPE: SC TO-I/A SEC ACT: 1934 Act SEC FILE NUMBER: 005-93598 FILM NUMBER: 261662240\n\nD. Most Important Points\nOaktree Strategic Credit Fund is on the watchlist and matched a recent SC TO-I/A filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
+    "openarena_title": "SEC Filing Analysis: I/A - Oaktree Strategic Credit Fund - SC TO-I/A",
+    "relevance_verdict": "HIGHLY RELEVANT TO PRIVATE CREDIT",
+    "one_line_takeaway": "OF DATE: 20261221 DATE AS OF CHANGE: 20261221 SUBJECT COMPANY: COMPANY DATA: COMPANY CONFORMED NAME: Oaktree Strategic Credit Fund CENTRAL INDEX KEY: 0001872371 ORGANIZATION NAME: EIN: 876478015 FISCAL YEAR END: 0930 FILING VALUES: FORM TYPE: SC TO-I/A SEC ACT: 1934 Act SEC FILE NUMBER: 005-93598 FILM NUMBER: 261662240",
+    "whats_new": [
+      "Matched keywords: credit fund, direct lending, private credit, private debt, structured credit. OF DATE: 20261221 DATE AS OF CHANGE: 20261221 SUBJECT COMPANY: COMPANY DATA: COMPANY CONFORMED NAME: Oaktree Strategic Credit Fund CENTRAL INDEX KEY: 0001872371 ORGANIZATION NAME: EIN: 876478015 FISCAL YEAR END: 0930 FILING VALUES: FORM TYPE: SC TO-I/A SEC ACT: 1934 Act SEC FILE NUMBER: 005-93598 FILM NUMBER: 261662240"
+    ],
+    "remaining_sections": {
+      "most_important_points": [
+        "Oaktree Strategic Credit Fund is on the watchlist and matched a recent SC TO-I/A filing."
+      ],
+      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
+    },
+    "wire_recommendation": "HIGH",
+    "analysis_source": "fallback",
+    "openarena_error": "HTTP Error 401: Invalid Token",
+    "source": "sec-daily-index"
+  },
+  {
     "accession_number": "0001193125-26-503121",
     "cik": "0001950803",
     "company_name": "K - Stepstone Private Credit Fund LLC",
@@ -2574,73 +2643,6 @@
     "remaining_sections": {
       "most_important_points": [
         "Bain Capital Private Credit is on the watchlist and matched a recent 8-K filing."
-      ],
-      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
-    },
-    "wire_recommendation": "HIGH",
-    "analysis_source": "fallback",
-    "openarena_error": "HTTP Error 401: Invalid Token",
-    "source": "sec-daily-index"
-  },
-  {
-    "accession_number": "0001213900-26-107187",
-    "cik": "0001377936",
-    "company_name": "Q - SARATOGA INVESTMENT CORP.",
-    "form_type": "10-Q",
-    "filed_date": "2026-10-06",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/1377936/000121390026107187/0001213900-26-107187.txt",
-    "index_url": "https://www.sec.gov/Archives/edgar/data/1377936/000121390026107187/0001213900-26-107187-index.html",
-    "tracked_name": "Saratoga Investment Corp.",
-    "tracked_type": "Public",
-    "matched_keywords": [
-      "direct lending",
-      "private debt",
-      "senior secured"
-    ],
-    "description": "interest, tax, depreciation and amortization (&#8220;EBITDA&#8221;) of between $2 million and $50 million, both through direct lending and through participation in loan syndicates. We may also invest up to 30.0% of the portfolio in opportunistic investments in order to seek to enhance returns to stockholders. Such inve",
-    "openarena_output": "SEC Filing Analysis: Q - SARATOGA INVESTMENT CORP. - 10-Q\nA. Relevance Verdict\nRELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\ninterest, tax, depreciation and amortization (&#8220;EBITDA&#8221;) of between $2 million and $50 million, both through direct lending and through participation in loan syndicates. We may also invest up to 30.0% of the portfolio in opportunistic investments in order to seek to enhance returns to stockholders. Such inve\n\nC. What's New\nMatched keywords: direct lending, private debt, senior secured.\ninterest, tax, depreciation and amortization (&#8220;EBITDA&#8221;) of between $2 million and $50 million, both through direct lending and through participation in loan syndicates. We may also invest up to 30.0% of the portfolio in opportunistic investments in order to seek to enhance returns to stockholders. Such inve\n\nD. Most Important Points\nSaratoga Investment Corp. is on the watchlist and matched a recent 10-Q filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
-    "openarena_title": "SEC Filing Analysis: Q - SARATOGA INVESTMENT CORP. - 10-Q",
-    "relevance_verdict": "RELEVANT TO PRIVATE CREDIT",
-    "one_line_takeaway": "interest, tax, depreciation and amortization (&#8220;EBITDA&#8221;) of between $2 million and $50 million, both through direct lending and through participation in loan syndicates. We may also invest up to 30.0% of the portfolio in opportunistic investments in order to seek to enhance returns to stockholders. Such inve",
-    "whats_new": [
-      "Matched keywords: direct lending, private debt, senior secured. interest, tax, depreciation and amortization (&#8220;EBITDA&#8221;) of between $2 million and $50 million, both through direct lending and through participation in loan syndicates. We may also invest up to 30.0% of the portfolio in opportunistic investments in order to seek to enhance returns to stockholders. Such inve"
-    ],
-    "remaining_sections": {
-      "most_important_points": [
-        "Saratoga Investment Corp. is on the watchlist and matched a recent 10-Q filing."
-      ],
-      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
-    },
-    "wire_recommendation": "UNKNOWN",
-    "analysis_source": "fallback",
-    "openarena_error": "HTTP Error 401: Invalid Token",
-    "source": "sec-daily-index"
-  },
-  {
-    "accession_number": "0001213900-26-107199",
-    "cik": "0001377936",
-    "company_name": "K - SARATOGA INVESTMENT CORP.",
-    "form_type": "8-K",
-    "filed_date": "2026-10-06",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/1377936/000121390026107199/0001213900-26-107199.txt",
-    "index_url": "https://www.sec.gov/Archives/edgar/data/1377936/000121390026107199/0001213900-26-107199-index.html",
-    "tracked_name": "Saratoga Investment Corp.",
-    "tracked_type": "Public",
-    "matched_keywords": [
-      "private credit",
-      "senior secured"
-    ],
-    "description": "8-K item sections referenced: 2.02, 9.01",
-    "openarena_output": "SEC Filing Analysis: K - SARATOGA INVESTMENT CORP. - 8-K\nA. Relevance Verdict\nHIGHLY RELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\n8-K item sections referenced: 2.02, 9.01\n\nC. What's New\nMatched keywords: private credit, senior secured.\n8-K item sections referenced: 2.02, 9.01\n\nD. Most Important Points\nSaratoga Investment Corp. is on the watchlist and matched a recent 8-K filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
-    "openarena_title": "SEC Filing Analysis: K - SARATOGA INVESTMENT CORP. - 8-K",
-    "relevance_verdict": "HIGHLY RELEVANT TO PRIVATE CREDIT",
-    "one_line_takeaway": "8-K item sections referenced: 2.02, 9.01",
-    "whats_new": [
-      "Matched keywords: private credit, senior secured. 8-K item sections referenced: 2.02, 9.01"
-    ],
-    "remaining_sections": {
-      "most_important_points": [
-        "Saratoga Investment Corp. is on the watchlist and matched a recent 8-K filing."
       ],
       "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
     },
