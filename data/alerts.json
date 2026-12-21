@@ -1,5 +1,38 @@
 [
   {
+    "accession_number": "0001193125-26-505290",
+    "cik": "0002061670",
+    "company_name": "K - Monroe Capital Enhanced Corporate Lending Fund",
+    "form_type": "8-K",
+    "filed_date": "2026-12-21",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2061670/000119312526505290/0001193125-26-505290.txt",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/2061670/000119312526505290/0001193125-26-505290-index.html",
+    "tracked_name": "Monroe Capital Corporation",
+    "tracked_type": "Public",
+    "matched_keywords": [
+      "lending fund",
+      "senior secured"
+    ],
+    "description": "8-K item sections referenced: 8.01",
+    "openarena_output": "SEC Filing Analysis: K - Monroe Capital Enhanced Corporate Lending Fund - 8-K\nA. Relevance Verdict\nRELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\n8-K item sections referenced: 8.01\n\nC. What's New\nMatched keywords: lending fund, senior secured.\n8-K item sections referenced: 8.01\n\nD. Most Important Points\nMonroe Capital Corporation is on the watchlist and matched a recent 8-K filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
+    "openarena_title": "SEC Filing Analysis: K - Monroe Capital Enhanced Corporate Lending Fund - 8-K",
+    "relevance_verdict": "RELEVANT TO PRIVATE CREDIT",
+    "one_line_takeaway": "8-K item sections referenced: 8.01",
+    "whats_new": [
+      "Matched keywords: lending fund, senior secured. 8-K item sections referenced: 8.01"
+    ],
+    "remaining_sections": {
+      "most_important_points": [
+        "Monroe Capital Corporation is on the watchlist and matched a recent 8-K filing."
+      ],
+      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
+    },
+    "wire_recommendation": "UNKNOWN",
+    "analysis_source": "fallback",
+    "openarena_error": "HTTP Error 401: Invalid Token",
+    "source": "sec-daily-index"
+  },
+  {
     "accession_number": "0001803498-26-000069",
     "cik": "0001803498",
     "company_name": "K - Blackstone Private Credit Fund",
@@ -2614,39 +2647,6 @@
       "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
     },
     "wire_recommendation": "UNKNOWN",
-    "analysis_source": "fallback",
-    "openarena_error": "HTTP Error 401: Invalid Token",
-    "source": "sec-daily-index"
-  },
-  {
-    "accession_number": "0001193125-26-418095",
-    "cik": "0001899017",
-    "company_name": "K - Bain Capital Private Credit",
-    "form_type": "8-K",
-    "filed_date": "2026-10-08",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/1899017/000119312526418095/0001193125-26-418095.txt",
-    "index_url": "https://www.sec.gov/Archives/edgar/data/1899017/000119312526418095/0001193125-26-418095-index.html",
-    "tracked_name": "Bain Capital Private Credit",
-    "tracked_type": "Private",
-    "matched_keywords": [
-      "private credit",
-      "private debt"
-    ],
-    "description": "8-K item sections referenced: 1.01, 2.03, 8.01",
-    "openarena_output": "SEC Filing Analysis: K - Bain Capital Private Credit - 8-K\nA. Relevance Verdict\nHIGHLY RELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\n8-K item sections referenced: 1.01, 2.03, 8.01\n\nC. What's New\nMatched keywords: private credit, private debt.\n8-K item sections referenced: 1.01, 2.03, 8.01\n\nD. Most Important Points\nBain Capital Private Credit is on the watchlist and matched a recent 8-K filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
-    "openarena_title": "SEC Filing Analysis: K - Bain Capital Private Credit - 8-K",
-    "relevance_verdict": "HIGHLY RELEVANT TO PRIVATE CREDIT",
-    "one_line_takeaway": "8-K item sections referenced: 1.01, 2.03, 8.01",
-    "whats_new": [
-      "Matched keywords: private credit, private debt. 8-K item sections referenced: 1.01, 2.03, 8.01"
-    ],
-    "remaining_sections": {
-      "most_important_points": [
-        "Bain Capital Private Credit is on the watchlist and matched a recent 8-K filing."
-      ],
-      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
-    },
-    "wire_recommendation": "HIGH",
     "analysis_source": "fallback",
     "openarena_error": "HTTP Error 401: Invalid Token",
     "source": "sec-daily-index"
