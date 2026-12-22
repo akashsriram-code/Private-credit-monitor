@@ -33,6 +33,38 @@
     "source": "sec-daily-index"
   },
   {
+    "accession_number": "0001193125-26-506950",
+    "cik": "0001278752",
+    "company_name": "K - MidCap Financial Investment Corp",
+    "form_type": "8-K",
+    "filed_date": "2026-12-22",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1278752/000119312526506950/0001193125-26-506950.txt",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/1278752/000119312526506950/0001193125-26-506950-index.html",
+    "tracked_name": "MidCap Financial Investment Corporation",
+    "tracked_type": "Public",
+    "matched_keywords": [
+      "senior secured"
+    ],
+    "description": "8-K item sections referenced: 1.01, 2.03",
+    "openarena_output": "SEC Filing Analysis: K - MidCap Financial Investment Corp - 8-K\nA. Relevance Verdict\nRELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\n8-K item sections referenced: 1.01, 2.03\n\nC. What's New\nMatched keywords: senior secured.\n8-K item sections referenced: 1.01, 2.03\n\nD. Most Important Points\nMidCap Financial Investment Corporation is on the watchlist and matched a recent 8-K filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
+    "openarena_title": "SEC Filing Analysis: K - MidCap Financial Investment Corp - 8-K",
+    "relevance_verdict": "RELEVANT TO PRIVATE CREDIT",
+    "one_line_takeaway": "8-K item sections referenced: 1.01, 2.03",
+    "whats_new": [
+      "Matched keywords: senior secured. 8-K item sections referenced: 1.01, 2.03"
+    ],
+    "remaining_sections": {
+      "most_important_points": [
+        "MidCap Financial Investment Corporation is on the watchlist and matched a recent 8-K filing."
+      ],
+      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
+    },
+    "wire_recommendation": "UNKNOWN",
+    "analysis_source": "fallback",
+    "openarena_error": "HTTP Error 401: Invalid Token",
+    "source": "sec-daily-index"
+  },
+  {
     "accession_number": "0001104659-26-139951",
     "cik": "0002031283",
     "company_name": "I/A - Stone Point Credit Income Fund",
@@ -2612,38 +2644,6 @@
     "remaining_sections": {
       "most_important_points": [
         "Capital Southwest Corporation is on the watchlist and matched a recent 8-K filing."
-      ],
-      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
-    },
-    "wire_recommendation": "UNKNOWN",
-    "analysis_source": "fallback",
-    "openarena_error": "HTTP Error 401: Invalid Token",
-    "source": "sec-daily-index"
-  },
-  {
-    "accession_number": "0001213900-26-108523",
-    "cik": "0001377936",
-    "company_name": "K - SARATOGA INVESTMENT CORP.",
-    "form_type": "8-K",
-    "filed_date": "2026-10-09",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/1377936/000121390026108523/0001213900-26-108523.txt",
-    "index_url": "https://www.sec.gov/Archives/edgar/data/1377936/000121390026108523/0001213900-26-108523-index.html",
-    "tracked_name": "Saratoga Investment Corp.",
-    "tracked_type": "Public",
-    "matched_keywords": [
-      "senior secured"
-    ],
-    "description": "8-K item sections referenced: 1.01, 2.03, 9.01",
-    "openarena_output": "SEC Filing Analysis: K - SARATOGA INVESTMENT CORP. - 8-K\nA. Relevance Verdict\nRELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\n8-K item sections referenced: 1.01, 2.03, 9.01\n\nC. What's New\nMatched keywords: senior secured.\n8-K item sections referenced: 1.01, 2.03, 9.01\n\nD. Most Important Points\nSaratoga Investment Corp. is on the watchlist and matched a recent 8-K filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
-    "openarena_title": "SEC Filing Analysis: K - SARATOGA INVESTMENT CORP. - 8-K",
-    "relevance_verdict": "RELEVANT TO PRIVATE CREDIT",
-    "one_line_takeaway": "8-K item sections referenced: 1.01, 2.03, 9.01",
-    "whats_new": [
-      "Matched keywords: senior secured. 8-K item sections referenced: 1.01, 2.03, 9.01"
-    ],
-    "remaining_sections": {
-      "most_important_points": [
-        "Saratoga Investment Corp. is on the watchlist and matched a recent 8-K filing."
       ],
       "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
     },
