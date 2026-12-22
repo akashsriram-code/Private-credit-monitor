@@ -1,5 +1,70 @@
 [
   {
+    "accession_number": "0001580642-26-008549",
+    "cik": "0002037804",
+    "company_name": "K - New Mountain Private Credit Fund",
+    "form_type": "8-K",
+    "filed_date": "2026-12-22",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2037804/000158064226008549/0001580642-26-008549.txt",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/2037804/000158064226008549/0001580642-26-008549-index.html",
+    "tracked_name": "New Mountain Private Credit Fund",
+    "tracked_type": "Private",
+    "matched_keywords": [
+      "credit fund",
+      "private credit"
+    ],
+    "description": "8-K item sections referenced: 7.01, 8.01",
+    "openarena_output": "SEC Filing Analysis: K - New Mountain Private Credit Fund - 8-K\nA. Relevance Verdict\nHIGHLY RELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\n8-K item sections referenced: 7.01, 8.01\n\nC. What's New\nMatched keywords: credit fund, private credit.\n8-K item sections referenced: 7.01, 8.01\n\nD. Most Important Points\nNew Mountain Private Credit Fund is on the watchlist and matched a recent 8-K filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
+    "openarena_title": "SEC Filing Analysis: K - New Mountain Private Credit Fund - 8-K",
+    "relevance_verdict": "HIGHLY RELEVANT TO PRIVATE CREDIT",
+    "one_line_takeaway": "8-K item sections referenced: 7.01, 8.01",
+    "whats_new": [
+      "Matched keywords: credit fund, private credit. 8-K item sections referenced: 7.01, 8.01"
+    ],
+    "remaining_sections": {
+      "most_important_points": [
+        "New Mountain Private Credit Fund is on the watchlist and matched a recent 8-K filing."
+      ],
+      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
+    },
+    "wire_recommendation": "HIGH",
+    "analysis_source": "fallback",
+    "openarena_error": "HTTP Error 401: Invalid Token",
+    "source": "sec-daily-index"
+  },
+  {
+    "accession_number": "0001104659-26-139951",
+    "cik": "0002031283",
+    "company_name": "I/A - Stone Point Credit Income Fund",
+    "form_type": "SC TO-I/A",
+    "filed_date": "2026-12-22",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2031283/000110465926139951/0001104659-26-139951.txt",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/2031283/000110465926139951/0001104659-26-139951-index.html",
+    "tracked_name": "Stone Point Credit Corp",
+    "tracked_type": "Private",
+    "matched_keywords": [
+      "credit income"
+    ],
+    "description": "LED AS OF DATE: 20261222 DATE AS OF CHANGE: 20261222 SUBJECT COMPANY: COMPANY DATA: COMPANY CONFORMED NAME: Stone Point Credit Income Fund CENTRAL INDEX KEY: 0002031283 ORGANIZATION NAME: EIN: 000000000 STATE OF INCORPORATION: DE FISCAL YEAR END: 1231 FILING VALUES: FORM TYPE: SC TO-I/A SEC ACT: 1934 Act SEC FILE NUMBE",
+    "openarena_output": "SEC Filing Analysis: I/A - Stone Point Credit Income Fund - SC TO-I/A\nA. Relevance Verdict\nRELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\nLED AS OF DATE: 20261222 DATE AS OF CHANGE: 20261222 SUBJECT COMPANY: COMPANY DATA: COMPANY CONFORMED NAME: Stone Point Credit Income Fund CENTRAL INDEX KEY: 0002031283 ORGANIZATION NAME: EIN: 000000000 STATE OF INCORPORATION: DE FISCAL YEAR END: 1231 FILING VALUES: FORM TYPE: SC TO-I/A SEC ACT: 1934 Act SEC FILE NUMBE\n\nC. What's New\nMatched keywords: credit income.\nLED AS OF DATE: 20261222 DATE AS OF CHANGE: 20261222 SUBJECT COMPANY: COMPANY DATA: COMPANY CONFORMED NAME: Stone Point Credit Income Fund CENTRAL INDEX KEY: 0002031283 ORGANIZATION NAME: EIN: 000000000 STATE OF INCORPORATION: DE FISCAL YEAR END: 1231 FILING VALUES: FORM TYPE: SC TO-I/A SEC ACT: 1934 Act SEC FILE NUMBE\n\nD. Most Important Points\nStone Point Credit Corp is on the watchlist and matched a recent SC TO-I/A filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
+    "openarena_title": "SEC Filing Analysis: I/A - Stone Point Credit Income Fund - SC TO-I/A",
+    "relevance_verdict": "RELEVANT TO PRIVATE CREDIT",
+    "one_line_takeaway": "LED AS OF DATE: 20261222 DATE AS OF CHANGE: 20261222 SUBJECT COMPANY: COMPANY DATA: COMPANY CONFORMED NAME: Stone Point Credit Income Fund CENTRAL INDEX KEY: 0002031283 ORGANIZATION NAME: EIN: 000000000 STATE OF INCORPORATION: DE FISCAL YEAR END: 1231 FILING VALUES: FORM TYPE: SC TO-I/A SEC ACT: 1934 Act SEC FILE NUMBE",
+    "whats_new": [
+      "Matched keywords: credit income. LED AS OF DATE: 20261222 DATE AS OF CHANGE: 20261222 SUBJECT COMPANY: COMPANY DATA: COMPANY CONFORMED NAME: Stone Point Credit Income Fund CENTRAL INDEX KEY: 0002031283 ORGANIZATION NAME: EIN: 000000000 STATE OF INCORPORATION: DE FISCAL YEAR END: 1231 FILING VALUES: FORM TYPE: SC TO-I/A SEC ACT: 1934 Act SEC FILE NUMBE"
+    ],
+    "remaining_sections": {
+      "most_important_points": [
+        "Stone Point Credit Corp is on the watchlist and matched a recent SC TO-I/A filing."
+      ],
+      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
+    },
+    "wire_recommendation": "UNKNOWN",
+    "analysis_source": "fallback",
+    "openarena_error": "HTTP Error 401: Invalid Token",
+    "source": "sec-daily-index"
+  },
+  {
     "accession_number": "0001193125-26-505290",
     "cik": "0002061670",
     "company_name": "K - Monroe Capital Enhanced Corporate Lending Fund",
@@ -2579,70 +2644,6 @@
     "remaining_sections": {
       "most_important_points": [
         "Saratoga Investment Corp. is on the watchlist and matched a recent 8-K filing."
-      ],
-      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
-    },
-    "wire_recommendation": "UNKNOWN",
-    "analysis_source": "fallback",
-    "openarena_error": "HTTP Error 401: Invalid Token",
-    "source": "sec-daily-index"
-  },
-  {
-    "accession_number": "0001193125-26-418097",
-    "cik": "0001786108",
-    "company_name": "K - Trinity Capital Inc.",
-    "form_type": "8-K",
-    "filed_date": "2026-10-08",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/1786108/000119312526418097/0001193125-26-418097.txt",
-    "index_url": "https://www.sec.gov/Archives/edgar/data/1786108/000119312526418097/0001193125-26-418097-index.html",
-    "tracked_name": "Trinity Capital Inc.",
-    "tracked_type": "Public",
-    "matched_keywords": [
-      "private credit"
-    ],
-    "description": "8-K item sections referenced: 7.01, 9.01",
-    "openarena_output": "SEC Filing Analysis: K - Trinity Capital Inc. - 8-K\nA. Relevance Verdict\nHIGHLY RELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\n8-K item sections referenced: 7.01, 9.01\n\nC. What's New\nMatched keywords: private credit.\n8-K item sections referenced: 7.01, 9.01\n\nD. Most Important Points\nTrinity Capital Inc. is on the watchlist and matched a recent 8-K filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
-    "openarena_title": "SEC Filing Analysis: K - Trinity Capital Inc. - 8-K",
-    "relevance_verdict": "HIGHLY RELEVANT TO PRIVATE CREDIT",
-    "one_line_takeaway": "8-K item sections referenced: 7.01, 9.01",
-    "whats_new": [
-      "Matched keywords: private credit. 8-K item sections referenced: 7.01, 9.01"
-    ],
-    "remaining_sections": {
-      "most_important_points": [
-        "Trinity Capital Inc. is on the watchlist and matched a recent 8-K filing."
-      ],
-      "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
-    },
-    "wire_recommendation": "HIGH",
-    "analysis_source": "fallback",
-    "openarena_error": "HTTP Error 401: Invalid Token",
-    "source": "sec-daily-index"
-  },
-  {
-    "accession_number": "0001104659-26-114718",
-    "cik": "0001422183",
-    "company_name": "K - FS KKR Capital Corp",
-    "form_type": "8-K",
-    "filed_date": "2026-10-08",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/1422183/000110465926114718/0001104659-26-114718.txt",
-    "index_url": "https://www.sec.gov/Archives/edgar/data/1422183/000110465926114718/0001104659-26-114718-index.html",
-    "tracked_name": "FS KKR Capital Corp.",
-    "tracked_type": "Public",
-    "matched_keywords": [
-      "senior secured"
-    ],
-    "description": "8-K item sections referenced: 7.01, 9.01",
-    "openarena_output": "SEC Filing Analysis: K - FS KKR Capital Corp - 8-K\nA. Relevance Verdict\nRELEVANT TO PRIVATE CREDIT\n\nB. One-Line Takeaway\n8-K item sections referenced: 7.01, 9.01\n\nC. What's New\nMatched keywords: senior secured.\n8-K item sections referenced: 7.01, 9.01\n\nD. Most Important Points\nFS KKR Capital Corp. is on the watchlist and matched a recent 8-K filing.\n\nE. Why It Matters Now\nThis filing matched the configured private credit watchlist and warrants editorial review.",
-    "openarena_title": "SEC Filing Analysis: K - FS KKR Capital Corp - 8-K",
-    "relevance_verdict": "RELEVANT TO PRIVATE CREDIT",
-    "one_line_takeaway": "8-K item sections referenced: 7.01, 9.01",
-    "whats_new": [
-      "Matched keywords: senior secured. 8-K item sections referenced: 7.01, 9.01"
-    ],
-    "remaining_sections": {
-      "most_important_points": [
-        "FS KKR Capital Corp. is on the watchlist and matched a recent 8-K filing."
       ],
       "why_it_matters_now": "This filing matched the configured private credit watchlist and warrants editorial review."
     },
